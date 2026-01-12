@@ -324,8 +324,3 @@ fun AccommodationLeadResultView(
 
 
 
-
-
-
-
-

@@ -1,0 +1,64 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Main body -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M20,60 L180,60 L180,112.5 L20,112.5 Z" />
+    <!-- Front cabin -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M20,60 L20,22.5 L70,22.5 L70,60 Z" />
+    <!-- Windows in cabin -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M30,30 L38,30 L38,42 L30,42 Z" />
+    <!-- Windows in main body -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M90,67.5 L110,67.5 L110,82.5 L90,82.5 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M120,67.5 L140,67.5 L140,82.5 L120,82.5 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M150,67.5 L170,67.5 L170,82.5 L150,82.5 Z" />
+    <!-- Wheels -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M50,120 A12,12 0 1,1 50,120" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M100,120 A12,12 0 1,1 100,120" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M150,120 A12,12 0 1,1 150,120" />
+</vector>
+
+
+
+
+
+
+
+

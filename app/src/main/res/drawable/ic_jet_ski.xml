@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Main body (hull) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M30,97.5 Q100,112.5 170,97.5 L160,67.5 L140,22.5 L60,22.5 L40,67.5 Z" />
+    <!-- Seat area -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M60,60 L140,60 L130,82.5 L70,82.5 Z" />
+    <!-- Handlebar -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M50,30 L150,30" />
+</vector>
+
+
+
+
+
+
+
+

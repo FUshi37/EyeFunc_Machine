@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Hull (boat bottom) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M10,120 Q100,135 190,120 L180,82.5 L20,82.5 Z" />
+    <!-- Deck -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M40,82.5 L160,82.5 L150,52.5 L50,52.5 Z" />
+    <!-- Mast -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M100,52.5 L100,15" />
+    <!-- Sail (triangle) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M100,15 L100,52.5 L140,37.5 Z" />
+    <!-- Flag -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M100,15 L130,15 L130,21 L100,21 Z" />
+</vector>
+
+
+
+
+
+
+
+

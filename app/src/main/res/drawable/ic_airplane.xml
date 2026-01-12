@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Fuselage -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M40,75 L160,75 L155,90 L45,90 Z" />
+    <!-- Nose -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M40,75 L20,82.5 L40,90 Z" />
+    <!-- Tail -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M160,75 L180,60 L180,90 L160,90 Z" />
+    <!-- Wings -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M80,75 L60,45 L80,82.5 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M120,75 L140,45 L120,82.5 Z" />
+    <!-- Tail fin -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M150,75 L165,30 L165,90 L150,90 Z" />
+</vector>
+
+
+
+
+
+
+
+

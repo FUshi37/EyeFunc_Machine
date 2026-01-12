@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Front wheel -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M50,90 A30,30 0 1,1 50,90" />
+    <!-- Rear wheel -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M150,90 A30,30 0 1,1 150,90" />
+    <!-- Frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M50,90 L80,45 L120,45 L150,90" />
+    <!-- Seat -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M120,45 L130,30 L140,30 L130,45 Z" />
+    <!-- Handlebars -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M80,45 L60,30 L60,22.5 L80,22.5 Z" />
+    <!-- Pedals -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M100,60 L110,60" />
+</vector>
+
+
+
+
+
+
+
+

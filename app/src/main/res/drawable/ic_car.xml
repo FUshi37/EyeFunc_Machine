@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Car body -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M30,90 L170,90 L170,112.5 L30,112.5 Z" />
+    <!-- Car top -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M50,60 L150,60 L150,90 L50,90 Z" />
+    <!-- Windshield -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M60,67.5 L80,67.5 L75,82.5 L60,82.5 Z" />
+    <!-- Rear window -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M120,67.5 L140,67.5 L145,82.5 L125,82.5 Z" />
+    <!-- Wheels -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M60,112.5 A15,15 0 1,1 60,112.5" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M140,112.5 A15,15 0 1,1 140,112.5" />
+</vector>
+
+
+
+
+
+
+
+

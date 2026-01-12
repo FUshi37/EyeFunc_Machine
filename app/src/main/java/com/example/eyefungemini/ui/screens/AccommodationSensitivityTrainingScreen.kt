@@ -392,8 +392,3 @@ fun AccommodationSensitivityResultView(
 
 
 
-
-
-
-
-

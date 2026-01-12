@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Trunk -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M90,105 L110,105 L110,135 L90,135 Z" />
+    <!-- Leaves (top) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M100,30 A40,40 0 1,1 100,30" />
+    <!-- Leaves (middle left) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M70,60 A30,30 0 1,1 70,60" />
+    <!-- Leaves (middle right) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M130,60 A30,30 0 1,1 130,60" />
+    <!-- Leaves (bottom left) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M60,90 A25,25 0 1,1 60,90" />
+    <!-- Leaves (bottom right) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M140,90 A25,25 0 1,1 140,90" />
+</vector>
+
+
+
+
+
+
+
+

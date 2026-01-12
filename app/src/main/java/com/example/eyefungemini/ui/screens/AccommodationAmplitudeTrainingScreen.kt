@@ -332,8 +332,3 @@ fun AccommodationAmplitudeResultView(
 
 
 
-
-
-
-
-
